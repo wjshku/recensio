@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Lisa Moore",
+    "age": 28,
+    "gender": "female",
+    "occupation": "Software Engineer",
+    "marital_status": "single",
+    "life_views": "balanced and pragmatic",
+    "risk_propensity": 9,
+    "trustfulness": 2,
+    "attitude_to_innovation": "focus on user experience over technical novelty"
+  },
+  {
+    "name": "James Miller",
+    "age": 63,
+    "gender": "male",
+    "occupation": "Sales Representative",
+    "marital_status": "married",
+    "life_views": "skeptical and analytical",
+    "risk_propensity": 10,
+    "trustfulness": 10,
+    "attitude_to_innovation": "excited by disruptive innovations"
+  },
+  {
+    "name": "Steven Rodriguez",
+    "age": 50,
+    "gender": "male",
+    "occupation": "Product Manager",
+    "marital_status": "divorced",
+    "life_views": "traditional and conservative",
+    "risk_propensity": 6,
+    "trustfulness": 5,
+    "attitude_to_innovation": "open to innovation but need evidence of reliability"
+  },
+  {
+    "name": "David Williams",
+    "age": 34,
+    "gender": "male",
+    "occupation": "Electrician",
+    "marital_status": "single",
+    "life_views": "community-focused and collaborative",
+    "risk_propensity": 2,
+    "trustfulness": 3,
+    "attitude_to_innovation": "concerned about technology replacing human jobs"
+  },
+  {
+    "name": "Daniel Wilson",
+    "age": 60,
+    "gender": "male",
+    "occupation": "UX Designer",
+    "marital_status": "single",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 2,
+    "trustfulness": 5,
+    "attitude_to_innovation": "see technology as a tool for solving real problems"
+  },
+  {
+    "name": "Daniel Lopez",
+    "age": 62,
+    "gender": "male",
+    "occupation": "Software Engineer",
+    "marital_status": "married",
+    "life_views": "idealistic and visionary",
+    "risk_propensity": 4,
+    "trustfulness": 4,
+    "attitude_to_innovation": "see technology as a tool for solving real problems"
+  },
+  {
+    "name": "Robert Martin",
+    "age": 39,
+    "gender": "male",
+    "occupation": "Professor",
+    "marital_status": "married",
+    "life_views": "idealistic and visionary",
+    "risk_propensity": 8,
+    "trustfulness": 4,
+    "attitude_to_innovation": "concerned about technology replacing human jobs"
+  },
+  {
+    "name": "Ruth Jones",
+    "age": 31,
+    "gender": "female",
+    "occupation": "Software Engineer",
+    "marital_status": "in a relationship",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 9,
+    "trustfulness": 3,
+    "attitude_to_innovation": "open to innovation but need evidence of reliability"
+  },
+  {
+    "name": "John Moore",
+    "age": 24,
+    "gender": "male",
+    "occupation": "Student",
+    "marital_status": "single",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 5,
+    "trustfulness": 3,
+    "attitude_to_innovation": "enthusiastic about cutting-edge technology"
+  },
+  {
+    "name": "Mary Jones",
+    "age": 56,
+    "gender": "female",
+    "occupation": "Business Analyst",
+    "marital_status": "single",
+    "life_views": "idealistic and visionary",
+    "risk_propensity": 3,
+    "trustfulness": 3,
+    "attitude_to_innovation": "focus on user experience over technical novelty"
+  },
+  {
+    "name": "Daniel Miller",
+    "age": 32,
+    "gender": "male",
+    "occupation": "Project Manager",
+    "marital_status": "single",
+    "life_views": "balanced and pragmatic",
+    "risk_propensity": 8,
+    "trustfulness": 9,
+    "attitude_to_innovation": "prefer proven and established solutions"
+  },
+  {
+    "name": "Linda Gonzalez",
+    "age": 34,
+    "gender": "female",
+    "occupation": "Retired",
+    "marital_status": "single",
+    "life_views": "adventurous and risk-taking",
+    "risk_propensity": 2,
+    "trustfulness": 8,
+    "attitude_to_innovation": "concerned about technology replacing human jobs"
+  },
+  {
+    "name": "Jordan Lopez",
+    "age": 32,
+    "gender": "non_binary",
+    "occupation": "Data Scientist",
+    "marital_status": "married",
+    "life_views": "idealistic and visionary",
+    "risk_propensity": 6,
+    "trustfulness": 5,
+    "attitude_to_innovation": "see technology as a tool for solving real problems"
+  },
+  {
+    "name": "Dorothy Taylor",
+    "age": 46,
+    "gender": "female",
+    "occupation": "Project Manager",
+    "marital_status": "single",
+    "life_views": "balanced and pragmatic",
+    "risk_propensity": 7,
+    "trustfulness": 1,
+    "attitude_to_innovation": "enthusiastic about cutting-edge technology"
+  },
+  {
+    "name": "Mary Taylor",
+    "age": 67,
+    "gender": "female",
+    "occupation": "Freelancer",
+    "marital_status": "divorced",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 10,
+    "trustfulness": 9,
+    "attitude_to_innovation": "skeptical of unproven new approaches"
+  },
+  {
+    "name": "Lee Miller",
+    "age": 29,
+    "gender": "non_binary",
+    "occupation": "Product Manager",
+    "marital_status": "married",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 5,
+    "trustfulness": 1,
+    "attitude_to_innovation": "focus on user experience over technical novelty"
+  },
+  {
+    "name": "Susan Anderson",
+    "age": 56,
+    "gender": "female",
+    "occupation": "Sales Representative",
+    "marital_status": "married",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 2,
+    "trustfulness": 7,
+    "attitude_to_innovation": "enthusiastic about cutting-edge technology"
+  },
+  {
+    "name": "Patricia Johnson",
+    "age": 48,
+    "gender": "female",
+    "occupation": "Professor",
+    "marital_status": "divorced",
+    "life_views": "progressive and innovative",
+    "risk_propensity": 7,
+    "trustfulness": 5,
+    "attitude_to_innovation": "excited by disruptive innovations"
+  },
+  {
+    "name": "Betty Gonzalez",
+    "age": 19,
+    "gender": "female",
+    "occupation": "Plumber",
+    "marital_status": "single",
+    "life_views": "optimistic and forward-thinking",
+    "risk_propensity": 8,
+    "trustfulness": 3,
+    "attitude_to_innovation": "see technology as a tool for solving real problems"
+  },
+  {
+    "name": "Richard Jackson",
+    "age": 56,
+    "gender": "male",
+    "occupation": "Teacher",
+    "marital_status": "married",
+    "life_views": "community-focused and collaborative",
+    "risk_propensity": 1,
+    "trustfulness": 5,
+    "attitude_to_innovation": "value incremental improvements over radical changes"
+  }
+]
