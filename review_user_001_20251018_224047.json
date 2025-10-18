@@ -1,0 +1,62 @@
+{
+  "profile_id": "user_001",
+  "user_demographics": {
+    "age": 43,
+    "gender": "Other",
+    "location": "Rural",
+    "education": "High School",
+    "income": "Medium"
+  },
+  "session_summary": {
+    "duration_seconds": 139.996165,
+    "pages_visited": 1,
+    "interactions_count": 12,
+    "success_rate": 1.0
+  },
+  "first_impression": "The website looks clean and professional",
+  "task_experience": "Clear information hierarchy helped me find what I wanted",
+  "likes_dislikes": {
+    "likes": [
+      "Responsive layout",
+      "Professional color scheme"
+    ],
+    "dislikes": [
+      "Poor color choices"
+    ]
+  },
+  "emotion_trust_signal": "This site feels trustworthy and professional",
+  "suggested_improvements": [
+    "Add more visual elements",
+    "Add more customer testimonials"
+  ],
+  "ratings": {
+    "overall": 100,
+    "usability": 91,
+    "design": 100,
+    "trust": 99,
+    "value": 95
+  },
+  "ai_insights": {
+    "interaction_pattern": "The user showed a thorough browsing pattern",
+    "navigation_effectiveness": "High",
+    "engagement_level": "Low",
+    "technical_issues": "None detected"
+  },
+  "screenshots": [
+    "gemini_snapshots/user_user_001_20251018_223826_initial_view_20251018_223828_684.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_0_20251018_223828_734.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_1_20251018_223843_753.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_2_20251018_223903_846.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_3_20251018_223917_062.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_4_20251018_223933_231.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_5_20251018_223939_203.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_6_20251018_223949_487.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_7_20251018_224002_416.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_8_20251018_224010_672.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_9_20251018_224019_445.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_10_20251018_224028_087.png",
+    "gemini_snapshots/user_user_001_20251018_223826_interaction_11_20251018_224037_882.png",
+    "gemini_snapshots/user_user_001_20251018_223826_final_view_20251018_224046_904.png"
+  ],
+  "generated_at": "2025-10-18T22:40:46.963627"
+}

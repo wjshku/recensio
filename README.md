@@ -1,259 +1,172 @@
-# Recensio - AI-Powered Review Generation System
+# Recensio - User Experience Simulation System
 
-Recensio is a comprehensive tool for generating realistic, diverse user reviews for startup websites using Claude AI and sophisticated user profiling.
+Recensio is an advanced user experience simulation platform that generates realistic feedback by simulating how 30 distinct user profiles interact with websites. Using real browser automation, the system captures authentic user interactions and generates structured feedback for website optimization.
 
-## Features
+## 🚀 Features
 
-- 🎯 **Diverse User Profiles**: Generate realistic user profiles with varied demographics, occupations, and personality traits
-- 🤖 **Claude AI Integration**: Uses Anthropic's Claude AI to generate authentic, context-aware reviews
-- 📊 **Advanced Analytics**: Comprehensive visualization and analysis of review data
-- 🔄 **Complete Pipeline**: End-to-end solution from profile generation to visualization
-- 💾 **Data Persistence**: JSON-based storage for all generated data
-- 🎨 **Interactive Dashboard**: HTML dashboard for exploring review insights
+- **30 Diverse User Profiles**: Automatically generates realistic user profiles with demographics, psychographics, and behavioral patterns
+- **Real Browser Automation**: Uses Playwright to simulate actual browsing behavior, not just theoretical interactions
+- **Intelligent Feedback Generation**: Analyzes browsing sessions to generate contextual feedback including:
+  - First impressions
+  - Task completion experience
+  - Likes and dislikes
+  - Trust signals
+  - Suggested improvements
+  - Numerical ratings (0-100)
+- **Comprehensive Analytics**: Aggregates results to identify top pain points, praised features, and segment differences
+- **Structured Output**: Produces detailed JSON reports for further analysis
 
-## Quick Start
+## 📊 User Profile Characteristics
 
-### 1. Setup Environment
+Each simulated user includes:
 
+### Demographics
+- Age (18-75)
+- Gender (Male, Female, Non-binary, Prefer not to say)
+- Region (North America, Europe, Asia-Pacific, etc.)
+
+### Psychographics
+- Tech Savviness (Beginner, Intermediate, Advanced, Expert)
+- Risk Tolerance (Very Low to Very High)
+- Trust Level (Very Low to Very High)
+- Innovation Attitude (Very Conservative to Very Progressive)
+
+### Goals & Context
+- Primary browsing goal (research, purchase, support, etc.)
+- Device context (mobile, desktop, tablet)
+- Time context (commute, work break, leisure, etc.)
+- Urgency level and brand familiarity
+
+## 🛠️ Installation
+
+1. Clone the repository:
 ```bash
-# Clone or navigate to the project directory
-cd /path/to/recensio
+git clone <repository-url>
+cd recensio
+```
 
-# Install dependencies
+2. Install dependencies:
+```bash
 pip install -r requirements.txt
-
-# Set your Anthropic API key
-export ANTHROPIC_API_KEY='your-api-key-here'
 ```
 
-Get your API key from [Anthropic Console](https://console.anthropic.com/).
+3. Install Playwright browsers:
+```bash
+playwright install
+```
 
-### 2. Run the Complete Pipeline
+## 🚀 Usage
+
+### Basic Usage
 
 ```bash
-# Generate 20 profiles, create reviews, and visualize results
-python main.py full-pipeline --count 20 --content "Your website content here..."
+python main.py https://example.com
 ```
 
-## Detailed Usage
-
-### Generate User Profiles
+### Advanced Usage
 
 ```bash
-# Generate 15 diverse user profiles
-python main.py generate-profiles --count 20 --output user_profiles.json
+# Simulate 50 users and save results
+python main.py https://example.com --users 50 --output results.json
+
+# Simulate 10 users with reduced output
+python main.py https://example.com --users 10 --quiet
 ```
 
-### Generate Reviews
+### Command Line Options
 
-```bash
-# Generate reviews from text content
-python main.py generate-reviews --content "Welcome to TechStart Solutions. We are a cutting-edge startup..."
+- `website_url`: The website URL to test (required)
+- `--users, -u`: Number of user profiles to simulate (default: 30)
+- `--output, -o`: Output file to save results (JSON format)
+- `--quiet, -q`: Reduce output verbosity
 
-# Generate reviews from a content file
-python main.py generate-reviews --content-file website_content.txt
+## 📋 Output Format
 
-# Use custom profiles and output file
-python main.py generate-reviews --profiles user_profiles.json --content "https://devshelter.org" --output user_reviews.json
-```
+The system generates a comprehensive JSON report with:
 
-### Create Visualizations
-
-```bash
-# Generate all visualizations from review data
-python main.py visualize --reviews user_reviews.json
-```
-
-This creates:
-- `score_distributions.png` - Histograms of clarity, UX, and value scores
-- `score_correlations.png` - Correlation heatmap between scores
-- `demographic_analysis.png` - Demographic breakdown of scores
-- `review_dashboard.html` - Interactive HTML dashboard
-
-## How It Works
-
-### User Profile Generation
-
-The system generates diverse user profiles with:
-- **Demographics**: Age, gender, occupation, marital status
-- **Personality Traits**: Risk tolerance (1-10), trustfulness (1-10)
-- **Life Views**: Optimistic, practical, adventurous, etc.
-- **Innovation Attitudes**: From tech-enthusiastic to skeptical
-
-### Review Generation
-
-Using Claude AI, the system:
-1. **Personalizes prompts** with each user's unique profile
-2. **Analyzes website content** through the user's perspective
-3. **Generates authentic reviews** (150-350 characters) that reflect real user opinions
-4. **Provides quantitative scores** for Clarity, UX/Design, and Value Proposition
-
-### Review Characteristics
-
-- **Balanced**: Includes both positive and negative aspects
-- **Personal**: Based on user's age, occupation, and personality
-- **Realistic**: Avoids generic praise, focuses on specific strengths/weaknesses
-- **Contextual**: Reacts to actual website content provided
-
-## API Reference
-
-### UserProfileGenerator
-
-```python
-from userProfileGeneration import UserProfileGenerator
-
-generator = UserProfileGenerator()
-profiles = generator.generate_multiple_profiles(10)
-generator.save_profiles_to_json(profiles, 'profiles.json')
-```
-
-### ClaudeReviewGenerator
-
-```python
-from userReviewGeneration import ClaudeReviewGenerator
-
-generator = ClaudeReviewGenerator()
-reviews = generator.generate_multiple_reviews(profiles, website_content)
-save_reviews_to_json(reviews, 'reviews.json')
-```
-
-### ReviewVisualizer
-
-```python
-from visualization import ReviewVisualizer
-
-visualizer = ReviewVisualizer(reviews_file='reviews.json')
-visualizer.plot_score_distributions()
-visualizer.generate_summary_report()
-```
-
-## Configuration
-
-### Environment Variables
-
-- `ANTHROPIC_API_KEY`: Your Anthropic API key (required)
-
-### Model Selection
-
-Default model is `claude-3-haiku-20240307`. You can change this in the code:
-
-```python
-generator = ClaudeReviewGenerator(model="claude-3-haiku-20240307")
-```
-
-## Output Files
-
-### Generated Files
-
-- `user_profiles.json` - User profile data
-- `generated_reviews.json` - Review data with scores
-- `score_distributions.png` - Score histograms
-- `score_correlations.png` - Correlation analysis
-- `demographic_analysis.png` - Demographic insights
-- `review_dashboard.html` - Interactive dashboard
-
-### Data Format
-
-#### User Profile
 ```json
 {
-  "name": "John Smith",
-  "age": 35,
-  "gender": "male",
-  "occupation": "Software Engineer",
-  "marital_status": "married",
-  "life_views": "optimistic and forward-thinking",
-  "risk_propensity": 7,
-  "trustfulness": 8,
-  "attitude_to_innovation": "enthusiastic about cutting-edge technology"
+  "website_url": "https://example.com",
+  "simulation_config": {
+    "num_users": 30,
+    "timestamp": "2025-01-01T00:00:00Z"
+  },
+  "profiles": [...],     // 30 user profile objects
+  "reviews": [...],      // 30 review objects
+  "session_data": [...], // 30 session data objects
+  "summary": {           // Aggregated analysis
+    "total_users": 30,
+    "average_scores": {
+      "clarity": 72.5,
+      "usefulness": 68.3,
+      "design": 75.1,
+      "trust": 71.8,
+      "overall": 71.9
+    },
+    "top_pain_points": [...],
+    "top_praised_features": [...],
+    "segment_analysis": {...},
+    "session_metrics": {...},
+    "demographic_breakdown": {...}
+  }
 }
 ```
 
-#### Review Data
-```json
-{
-  "user_profile": {...},
-  "review_text": "As a 35-year-old software engineer...",
-  "clarity_score": 85,
-  "ux_design_score": 78,
-  "value_proposition_score": 82,
-  "timestamp": "2024-01-15T10:30:00",
-  "model_used": "claude-3-haiku-20240307"
-}
-```
+## 🔍 Analysis Features
 
-## Advanced Features
+### Average Scores
+- **Clarity**: How clear the website's purpose and navigation are
+- **Usefulness**: How well the site helps users achieve their goals
+- **Design**: Visual appeal and user interface quality
+- **Trust**: Credibility and security perceptions
 
-### Custom Website Content
+### Top Insights
+- **Pain Points**: Most common user complaints (with frequency percentages)
+- **Praised Features**: Most appreciated aspects (with frequency percentages)
 
-You can provide detailed website content for more accurate reviews:
+### Segment Analysis
+- **Trust-based**: Differences between high-trust vs. skeptical users
+- **Tech-savvy**: Variations between beginner and expert users
+- **Regional**: Geographic differences in perception
 
-```bash
-# From file
-echo "Welcome to StartupXYZ. We provide AI-powered analytics..." > content.txt
-python main.py full-pipeline --content-file content.txt --count 25
+### Session Metrics
+- Average session duration
+- Average interactions per session
+- Average pages visited
 
-# From URL (basic scraping)
-python main.py generate-reviews --content "https://startupxyz.com"
-```
+## 🧠 How It Works
 
-### Rate Limiting
+1. **Profile Generation**: Creates 30 diverse user profiles based on real demographic and psychographic distributions
 
-Control API call frequency to avoid rate limits:
+2. **Browser Simulation**: For each user profile:
+   - Launches a real browser instance
+   - Navigates to the target website
+   - Performs actions based on user characteristics (tech savviness, goals, etc.)
+   - Captures detailed interaction logs
 
-```bash
-python main.py generate-reviews --delay 2.0 --content "..."
-```
+3. **Feedback Generation**: Analyzes the browsing session to generate realistic feedback:
+   - Evaluates action success rates and natural browsing patterns
+   - Considers user psychographics in scoring
+   - Generates contextual likes, dislikes, and suggestions
 
-### Analysis Insights
+4. **Aggregation**: Combines all reviews to identify patterns and insights
 
-The visualization system provides:
-- **Score distributions** across all reviews
-- **Correlation analysis** between different metrics
-- **Demographic breakdowns** by age, gender, occupation
-- **Personality trait analysis** (risk tolerance vs scores)
-- **Interactive HTML dashboard** for exploration
+## 🎯 Use Cases
 
-## Troubleshooting
+- **Website Optimization**: Identify UX issues before launch
+- **A/B Testing**: Compare user experience across design variations
+- **Accessibility Testing**: Simulate users with different tech savviness levels
+- **Conversion Optimization**: Understand user behavior patterns
+- **Content Strategy**: Identify which pages and features resonate most
 
-### Common Issues
+## 🤝 Contributing
 
-1. **"anthropic package not installed"**
-   ```bash
-   pip install anthropic
-   ```
+Contributions are welcome! Please feel free to submit pull requests, report issues, or suggest enhancements.
 
-2. **"API key not found"**
-   ```bash
-   export ANTHROPIC_API_KEY='your-key-here'
-   ```
+## 📄 License
 
-3. **"No review data found"**
-   - Generate reviews first: `python main.py generate-reviews --content "..."`
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-4. **Rate limiting errors**
-   - Increase delay: `--delay 3.0`
-   - Use fewer profiles initially
+## ⚠️ Disclaimer
 
-### Performance Tips
-
-- Start with small profile counts (5-10) for testing
-- Use `--delay 1.0` or higher for production runs
-- Profile generation is fast; review generation takes time due to API calls
-
-## Contributing
-
-This is a complete, production-ready system. Key areas for enhancement:
-- Additional demographic diversity
-- More sophisticated website scraping
-- Advanced NLP analysis of reviews
-- Integration with other AI models
-- Web-based dashboard improvements
-
-## License
-
-This project is provided as-is for educational and commercial use.
-
----
-
-**Made with ❤️ for startup founders who want authentic user feedback**
+This tool simulates user behavior for research and testing purposes. Results should be used as one data point among many in user experience research. Always combine automated testing with real user studies for comprehensive insights.

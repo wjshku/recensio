@@ -1,0 +1,57 @@
+{
+  "profile_id": "user_001",
+  "user_demographics": {
+    "age": 32,
+    "gender": "Male",
+    "location": "Urban",
+    "education": "Bachelor's",
+    "income": "Low"
+  },
+  "session_summary": {
+    "duration_seconds": 53.867117,
+    "pages_visited": 1,
+    "interactions_count": 3,
+    "success_rate": 0.0
+  },
+  "first_impression": "Hard to understand what this site is about at first glance",
+  "task_experience": "Frustrating experience - gave up trying to find what I needed",
+  "likes_dislikes": {
+    "likes": [
+      "Clean, modern design",
+      "Good use of white space"
+    ],
+    "dislikes": [
+      "Inconsistent design",
+      "Too many pop-ups"
+    ]
+  },
+  "emotion_trust_signal": "Questionable design makes me doubt the legitimacy",
+  "suggested_improvements": [
+    "Improve loading speeds",
+    "Simplify the navigation menu",
+    "Create a FAQ section",
+    "Add more visual elements",
+    "Add a search bar to the homepage"
+  ],
+  "ratings": {
+    "overall": 44,
+    "usability": 10,
+    "design": 24,
+    "trust": 5,
+    "value": 15
+  },
+  "ai_insights": {
+    "interaction_pattern": "The user showed a quick browsing pattern",
+    "navigation_effectiveness": "Low",
+    "engagement_level": "Low",
+    "technical_issues": "Some interaction failures observed"
+  },
+  "screenshots": [
+    "gemini_snapshots/user_user_001_20251018_221008_initial_view_20251018_221013_291.png",
+    "gemini_snapshots/user_user_001_20251018_221008_interaction_0_20251018_221014_134.png",
+    "gemini_snapshots/user_user_001_20251018_221008_interaction_1_20251018_221034_183.png",
+    "gemini_snapshots/user_user_001_20251018_221008_interaction_2_20251018_221048_780.png",
+    "gemini_snapshots/user_user_001_20251018_221008_final_view_20251018_221102_385.png"
+  ],
+  "generated_at": "2025-10-18T22:11:03.275212"
+}

@@ -1,0 +1,55 @@
+{
+  "profile_id": "user_001",
+  "user_demographics": {
+    "age": 25,
+    "gender": "Male",
+    "location": "Rural",
+    "education": "High School",
+    "income": "Low"
+  },
+  "session_summary": {
+    "duration_seconds": 1.899904,
+    "pages_visited": 1,
+    "interactions_count": 0,
+    "success_rate": 0.0
+  },
+  "first_impression": "Poor first impression - too busy and confusing",
+  "task_experience": "Poor user experience made it impossible to complete my task",
+  "likes_dislikes": {
+    "likes": [
+      "Clear typography",
+      "Intuitive navigation"
+    ],
+    "dislikes": [
+      "Hard to read text",
+      "Inconsistent design",
+      "Slow page loads"
+    ]
+  },
+  "emotion_trust_signal": "Questionable design makes me doubt the legitimacy",
+  "suggested_improvements": [
+    "Add breadcrumb navigation",
+    "Create a FAQ section",
+    "Improve loading speeds",
+    "Add a search bar to the homepage"
+  ],
+  "ratings": {
+    "overall": 10,
+    "usability": 10,
+    "design": 10,
+    "trust": 5,
+    "value": 10
+  },
+  "ai_insights": {
+    "interaction_pattern": "The user showed a quick browsing pattern",
+    "navigation_effectiveness": "Low",
+    "engagement_level": "Low",
+    "technical_issues": "Some interaction failures observed"
+  },
+  "screenshots": [
+    "gemini_snapshots/user_user_001_20251018_221855_initial_view_20251018_221857_304.png",
+    "gemini_snapshots/user_user_001_20251018_221855_interaction_0_20251018_221857_388.png",
+    "gemini_snapshots/user_user_001_20251018_221855_final_view_20251018_221857_471.png"
+  ],
+  "generated_at": "2025-10-18T22:18:57.554727"
+}
